@@ -1,4 +1,4 @@
-## LocalShare
+## Localio
 
 A high-performance cross-platform file sharing application for macOS (Apple Silicon) and Android. Share files seamlessly over your local network (LAN) with blazing-fast transfer speeds.
 
@@ -23,7 +23,7 @@ A high-performance cross-platform file sharing application for macOS (Apple Sili
    - Select files to send
    - Tap "Send"
 4. **Track Progress**: Monitor transfer progress in real-time
-5. **Access Files**: Received files are saved in the LocalShare folder
+5. **Access Files**: Received files are saved in the Localio folder
 
 ### Installation
 
@@ -68,7 +68,7 @@ flutter build macos --release
 
 ### Privacy
 
-LocalShare does not collect or store any personal data. All file transfers happen directly between devices on your local network. No data is sent to external servers or stored in the cloud.
+Localio does not collect or store any personal data. All file transfers happen directly between devices on your local network. No data is sent to external servers or stored in the cloud.
 
 ### Troubleshooting
 
