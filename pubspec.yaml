@@ -1,0 +1,58 @@
+name: localshare
+description: Localio - A high-performance local file sharing app for macOS and Android
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  
+  # Network & File Transfer
+  network_info_plus: ^4.1.0
+  shelf: ^1.4.1
+  http: ^1.1.0
+  dio: ^5.4.0
+  
+  # File Management
+  file_picker: ^5.5.0
+  path_provider: ^2.1.1
+  path: ^1.8.3
+  open_filex: ^4.3.4
+  
+  # Permissions
+  permission_handler: ^10.4.5
+  
+  # UI & State Management
+  provider: ^6.1.1
+  flutter_slidable: ^3.0.1
+  
+  # QR Code
+  qr_flutter: ^4.1.0
+  
+  # Utils
+  share_plus: ^7.2.1
+  device_info_plus: ^9.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon.png"
+  macos:
+    generate: true
+    image_path: "assets/icon.png"
